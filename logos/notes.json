@@ -1,0 +1,137 @@
+{
+  "categories": [
+    {
+      "id": 0,
+      "name": "Acura"
+    },
+    {
+      "id": 1,
+      "name": "Alfa Romeo"
+    },
+    {
+      "id": 2,
+      "name": "BMW"
+    },
+    {
+      "id": 3,
+      "name": "Citroen"
+    },
+    {
+      "id": 4,
+      "name": "Dacia"
+    },
+    {
+      "id": 5,
+      "name": "Daewoo"
+    },
+    {
+      "id": 6,
+      "name": "Ford"
+    },
+    {
+      "id": 7,
+      "name": "GMC"
+    },
+    {
+      "id": 8,
+      "name": "Honda"
+    },
+    {
+      "id": 9,
+      "name": "Hyundai"
+    },
+    {
+      "id": 10,
+      "name": "Jeep"
+    },
+    {
+      "id": 11,
+      "name": "Kia"
+    },
+    {
+      "id": 12,
+      "name": "Lancia"
+    },
+    {
+      "id": 13,
+      "name": "Land Rover"
+    },
+    {
+      "id": 14,
+      "name": "Lexus"
+    },
+    {
+      "id": 15,
+      "name": "Mazda"
+    },
+    {
+      "id": 16,
+      "name": "Mercedes"
+    },
+    {
+      "id": 17,
+      "name": "Mini"
+    },
+    {
+      "id": 18,
+      "name": "Mitsubishi"
+    },
+    {
+      "id": 19,
+      "name": "Nissan"
+    },
+    {
+      "id": 20,
+      "name": "Opel"
+    },
+    {
+      "id": 21,
+      "name": "Peugeot"
+    },
+    {
+      "id": 22,
+      "name": "Renault"
+    },
+    {
+      "id": 23,
+      "name": "Seat"
+    },
+    {
+      "id": 24,
+      "name": "Skoda"
+    },
+    {
+      "id": 25,
+      "name": "Smart"
+    },
+    {
+      "id": 26,
+      "name": "Subaru"
+    },
+    {
+      "id": 27,
+      "name": "Suzuki"
+    },
+    {
+      "id": 28,
+      "name": "Tesla"
+    },
+    {
+      "id": 29,
+      "name": "Toyota"
+    },
+    {
+      "id": 30,
+      "name": "Volkswagen"
+    },
+    {
+      "id": 31,
+      "name": "Volvo"
+    }
+  ],
+  "info": {
+    "year": 2026,
+    "version": "1.0",
+    "contributor": "Label Studio"
+  }
+}

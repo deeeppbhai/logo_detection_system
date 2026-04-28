@@ -1,0 +1,32 @@
+Acura
+Alfa Romeo
+BMW
+Citroen
+Dacia
+Daewoo
+Ford
+GMC
+Honda
+Hyundai
+Jeep
+Kia
+Lancia
+Land Rover
+Lexus
+Mazda
+Mercedes
+Mini
+Mitsubishi
+Nissan
+Opel
+Peugeot
+Renault
+Seat
+Skoda
+Smart
+Subaru
+Suzuki
+Tesla
+Toyota
+Volkswagen
+Volvo
